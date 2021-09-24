@@ -38,7 +38,7 @@ you can also add selected to your options :
 
             <div class="custom-select" title="انتخاب شهر ..." data-search-box='true'>
                 <select>
-                    <option value="1" **selected** >قم</option>
+                    <option value="1" selected >قم</option>
                     <option value="2">مشهد</option>
                     <option value="3">...</option>
                 </select>
